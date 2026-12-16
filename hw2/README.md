@@ -60,11 +60,11 @@
 
 | Инструмент | Годы по данным программы (начало / окончание) | Годы при ручной проверке | Совпадение и комментарий |
 | --- | --- | --- | --- |
-| [Korg Prophecy SSP-1](https://www.smemmusic.ch/en/korg-prophecy-ssp-1-virtual-analog-synthesizer) | 1995 / 1999 | — | — |
-| [Oberheim OB-8](https://www.smemmusic.ch/en/oberheim-ob-8-analog-polyphonic-synthesizer) | 1983 / 1985 | — | — |
-| [Mutable Instruments Clouds](https://www.smemmusic.ch/en/mutable-instruments-clouds-texture-synthesizer) | 2015 / 2017 | — | — |
-| [Moog Minimoog Model D](https://www.smemmusic.ch/en/moog-minimoog-model-d-analog-monophonic-synthesizer-1) | NaN / 1981 | — | — |
-| [Roland SH-101](https://www.smemmusic.ch/en/roland-sh-101-analog-monophonic-synthesizer-0) | NaN / NaN | — | — |
+| Korg Prophecy SSP-1 | 1995 / 1999 | — | — |
+| Oberheim OB-8 | 1983 | 1985 | — | — |
+| Mutable Instruments Clouds | 2015 / 2017 | — | — |
+| Moog Minimoog Model D | NaN / 1981 | — | — |
+| Roland SH-101 | NaN / NaN | — | — |
 
 ## Предварительный ответ
 
